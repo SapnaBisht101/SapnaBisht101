@@ -26,7 +26,7 @@ I'm a Computer Science undergraduate at **NIT Uttarakhand (2023–2027)** who en
 
 | 🎓 Education | 🏅 Highlights |
 |:---|:---|
-| **NIT Uttarakhand**, B.Tech CSE<br/>CGPA **9.31 / 10** · 2023–2027 | **LeetCode:** 250+ problems solved<br/>**Code360:** 150+ problems solved |
+| **NIT Uttarakhand**, B.Tech CSE<br/>CGPA **9.31 / 10** · 2023–2027 | **LeetCode:** 550+ problems solved<br/> |
 
 </div>
 
