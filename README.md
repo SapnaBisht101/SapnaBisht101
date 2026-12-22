@@ -183,8 +183,8 @@ I'm a Computer Science undergraduate at **NIT Uttarakhand (2023–2027)** who en
 ## 📜 Certifications & Learning
 
 - **Introduction to Open Source** · IBM Developer Skills Network
-- **Generative AI and Agentic AI learning programs** · Accenture
-- **Cybersecurity & Identity and Access Management** · Accenture
+- **Generative AI and Agentic AI learning programs** · Udemy
+
 
 <br/>
 
