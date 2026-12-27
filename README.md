@@ -160,7 +160,7 @@ I'm a Computer Science undergraduate at **NIT Uttarakhand (2023–2027)** who en
 
 | Platform | Focus | Profile |
 |:---:|:---|:---:|
-| 🟡 **LeetCode** | 250+ problems solved | [View Profile](https://leetcode.com/u/SapnaBisht101/) |
+| 🟡 **LeetCode** | 550+ problems solved | [View Profile](https://leetcode.com/u/SapnaBisht101/) |
 | 🔵 **Codeforces** | Competitive programming | [View Profile](https://codeforces.com/profile/BT23CSE041) |
 | 🟤 **CodeChef** | Competitive programming | [View Profile](https://www.codechef.com/users/sapnabisht) |
 | 🟠 **Code360** | 150+ problems solved | [View Profile](https://www.naukri.com/code360/profile/SapnaBisht) |
